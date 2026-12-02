@@ -17,7 +17,7 @@
 
 Backend developer focused on **Python**, **REST API design**, and **distributed systems**. I build services applying **Clean Architecture, DDD, and TDD**, tested against real PostgreSQL in CI — from auth-heavy modular monoliths to **event-driven microservices** with RabbitMQ (idempotency, dead-letter queues, eventual consistency, end-to-end observability), including an **AI assistant service in NestJS**: an LLM agent with read-only tools whose citations are built by the server, not the model.
 
-I also build tooling for **AI coding agents**: a harness that won't let an agent call a task done until tests, types and lint pass.
+I also measure AI features instead of trusting them: the assistant has an **eval set** of 19 questions, 9 of them adversarial, run against the real model.
 
 I care about the **why** behind every decision, not just code that works.
 
